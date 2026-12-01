@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/0k0ler-_lj7fy.css","style"]
+:HC["/",""]
+:HL["/_next/static/chunks/2w9f9j1fs97qy.css","style"]
+:HL["/_next/static/chunks/284for8urisk8.css","style"]
+:HL["/_next/static/chunks/01htzn-f39tks.css","style"]
+:HL["/_next/static/chunks/43d1oz-kc1wdw.css","style"]
+:HL["/_next/static/chunks/1fgrluaiqk_hz.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"lumos-ai","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"work","h":131168,"c":"$Q2"}]]
+0:{"b":"9Rnp7UBBzxqjQ4p0-yuER","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

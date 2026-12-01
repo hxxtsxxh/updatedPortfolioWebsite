@@ -1,0 +1,45 @@
+Heet Shah
+Email: heet1356@gmail.com
+Portfolio: heettshahh.com
+LinkedIn: linkedin.com/in/heettshahh
+U.S. Citizen
+GitHub: github.com/hxxtsxxh
+Updated November 2026
+
+EDUCATION
+
+Georgia Institute of Technology | Atlanta, Georgia
+Bachelor of Science - Computer Science (Cybersecurity and Intelligence) | August 2023 – May 2026
+
+EXPERIENCE
+
+IBM | San Jose, California
+Software Developer | August 2026 – Present
+  - Production Agentic AI for ITSM: Shipped the ServiceNow skill for IBM’s agentic AI platform for Z operations, lifting acceptance pass rate 13 points (81% to 94%): 13 Python tools and 25 routing workflows across the ITSM incident, change-request, and CMDB lifecycle (creation, assignment, resolution, risk/impact transitions, CI dependency mapping).
+  - Zero-Egress Vector Search: Built semantic search for duplicate-incident detection (sentence-transformers, ChromaDB vector DB) tested on 1,000+ incidents, meeting IBM network compliance via local inference with zero external API calls.
+  - Anti-Hallucination Release Gate: Architected an LLM agent evaluation harness: a 700-line ground-truth grader (13 assertion types) validating agent output against live ServiceNow state, not keywords, plus 4 harness extensions for credential injection and state snapshots; gates a 75-case regression benchmark every release.
+  - Mainframe-to-CMDB Agent Orchestration: Unified IBM Concert for Z mainframe telemetry, the ServiceNow CMDB, and Zen Agent root-cause analysis (RCA) so a single natural-language query correlates operational anomalies with change requests, detects unauthorized changes, and computes dependency blast radius across 6,000+ configuration items.
+United Parcel Service (UPS) | Atlanta, Georgia
+Software Engineering Intern | June 2025 – August 2025
+  - RFID Package-Scanning Health Platform: Engineered an end-to-end system-health analytics platform on GCP (BigQuery, Cloud Storage, .NET Core) with autonomous SQL parsing for UPS’s RFID-based Smart Package Smart Facility initiative, improving operational visibility and failure detection by 60% across global package-scanning systems.
+  - Misload Anomaly Detection: Built 1 unified system with 3 Looker Studio dashboards the operations team uses to flag misload anomalies (packages loaded on the wrong truck), plus a Gemini-powered LLM pipeline generating 7-day trend analysis for immediate corrective action.
+iVue | Atlanta, Georgia
+Software Engineering Intern | December 2023 – June 2024
+  - IoT Drone Fleet Infrastructure: Advanced IoT drone-network infrastructure for worldwide device monitoring and control (real-time telemetry, remote device management), improving global operational efficiency by 75%.
+  - Drone Command-and-Control Platform: Designed a centralized full-stack drone command-and-control web app (Vue.js frontend, Python backend) streamlining remote monitoring and operations.
+
+PROJECTS
+
+- Lumos - Walking-Route Safety Platform: Hacklytics 2026 2nd Overall winner, now scaling a geospatial ML route-safety engine across 13 U.S. cities so far: per-city LightGBM Poisson incident models (113K+ street segments in Atlanta) with held-out skill, fairness, and latency gates. Cut NYC p95 latency 27× (4.9 s to 0.18 s) by replacing whole-city scans with a 200 m grid index (byte-identical on 1,360 recorded plans). | Tech: Python, FastAPI, LightGBM, React, Cloud Run | lumos-safety.netlify.app
+- repo-ai - Sandboxed Change Verification CLI: Published a 60K-line Python CLI to PyPI that builds a SQLite FTS5 code index, maps diffs to impacted tests, and runs them in OS-level sandboxes (macOS Seatbelt, Linux bubblewrap) against the base commit. Autonomous-agent guardrails (Claude Code, Codex): isolated git worktrees, frozen acceptance tests, fail-closed spend caps; 3,500+ CI tests. | Tech: Python, SQLite, pytest, GitHub Actions | GitHub | PyPI | hxxtsxxh.github.io/repo-ai
+- Syllabi - AI Syllabus Management Platform: Launched a paid syllabus SaaS with 20+ users: multimodal Gemini extraction with schema-constrained structured outputs turns PDF and image syllabi into a multi-course dashboard with Google, Outlook, and Apple calendar sync (iCal), plus serverless Pro AI features (study-plan and lesson-plan generators, assignment breakdowns, cross-course insights). | Tech: React, TypeScript, Firebase, Gemini API, Stripe | syllabi.dev
+- Tide - Quote-Verified Research Tool: Built at SearchHack: a retrieval-grounded evidence engine that admits an LLM-extracted fact only when its quote matches the source verbatim, modeling sources, facts, and answers as a dependency DAG with incremental recompute. | Tech: TypeScript, Next.js, Claude API, Tavily, Vercel | GitHub | tide-search.vercel.app
+
+SKILLS
+
+• Languages: | Python, TypeScript, JavaScript, Java, SQL, C, Bash
+• AI & ML: | LLM agent orchestration, MCP, RAG, LLM evaluation, LangChain, embeddings, vector search
+- ML Libraries: PyTorch, TensorFlow, Hugging Face Transformers, scikit-learn, LightGBM, XGBoost, pandas, NumPy
+- Frameworks: React, Next.js, React Native, Three.js, SwiftUI, Node.js, FastAPI, .NET Core
+- Data & Cloud: Google Cloud (BigQuery, Cloud Run), AWS, Firebase, SQLite, ChromaDB, Docker, Kubernetes, Linux
+- Tools & Practices: Git, GitHub Actions, CI/CD, Azure DevOps, pytest, YAML, Agile
