@@ -1,0 +1,1454 @@
+{
+ "page": {
+  "w": 612,
+  "h": 792
+ },
+ "links": [
+  {
+   "url": "mailto:heet1356@gmail.com",
+   "x0": 0.7886,
+   "y0": 0.0487,
+   "x1": 0.9393,
+   "y1": 0.0709
+  },
+  {
+   "url": "https://heettshahh.com/",
+   "x0": 0.0537,
+   "y0": 0.0684,
+   "x1": 0.2418,
+   "y1": 0.086
+  },
+  {
+   "url": "https://linkedin.com/in/heettshahh",
+   "x0": 0.0537,
+   "y0": 0.0835,
+   "x1": 0.329,
+   "y1": 0.1011
+  },
+  {
+   "url": "https://github.com/hxxtsxxh",
+   "x0": 0.0537,
+   "y0": 0.0986,
+   "x1": 0.2751,
+   "y1": 0.1162
+  },
+  {
+   "url": "https://lumos-safety.netlify.app/",
+   "x0": 0.7829,
+   "y0": 0.664,
+   "x1": 0.9428,
+   "y1": 0.6798
+  },
+  {
+   "url": "https://github.com/hxxtsxxh/repo-ai",
+   "x0": 0.5831,
+   "y0": 0.724,
+   "x1": 0.6362,
+   "y1": 0.7403
+  },
+  {
+   "url": "https://pypi.org/project/repo-ai-cli/",
+   "x0": 0.6522,
+   "y0": 0.724,
+   "x1": 0.6894,
+   "y1": 0.7403
+  },
+  {
+   "url": "https://hxxtsxxh.github.io/repo-ai/",
+   "x0": 0.7053,
+   "y0": 0.724,
+   "x1": 0.8844,
+   "y1": 0.7403
+  },
+  {
+   "url": "https://syllabi.dev/",
+   "x0": 0.6211,
+   "y0": 0.7839,
+   "x1": 0.6939,
+   "y1": 0.7997
+  },
+  {
+   "url": "https://github.com/hxxtsxxh/tide",
+   "x0": 0.6586,
+   "y0": 0.8301,
+   "x1": 0.7117,
+   "y1": 0.8458
+  },
+  {
+   "url": "https://tide-search.vercel.app/",
+   "x0": 0.7277,
+   "y0": 0.8301,
+   "x1": 0.8721,
+   "y1": 0.8458
+  }
+ ],
+ "internal": [
+  {
+   "url": "/work/lumos-ai/",
+   "x0": 0.0716,
+   "y0": 0.6235,
+   "x1": 0.3783,
+   "y1": 0.6348
+  },
+  {
+   "url": "/work/repo-ai/",
+   "x0": 0.0716,
+   "y0": 0.6834,
+   "x1": 0.415,
+   "y1": 0.6947
+  },
+  {
+   "url": "/work/syllabi/",
+   "x0": 0.0716,
+   "y0": 0.7434,
+   "x1": 0.4053,
+   "y1": 0.7547
+  }
+ ],
+ "rows": [
+  {
+   "y": 51.6,
+   "x": 33.8,
+   "size": 17.2,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "Heet Shah",
+      "b": true,
+      "i": false
+     }
+    ],
+    [
+     {
+      "t": "Email: heet1356@gmail.com",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 63.5,
+   "x": 33.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "Portfolio: heettshahh.com",
+      "b": false,
+      "i": false,
+      "u": "https://heettshahh.com/"
+     }
+    ]
+   ]
+  },
+  {
+   "y": 75.5,
+   "x": 33.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "LinkedIn: linkedin.com/in/heettshahh",
+      "b": false,
+      "i": false,
+      "u": "https://linkedin.com/in/heettshahh"
+     }
+    ],
+    [
+     {
+      "t": "U.S. Citizen",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 87.4,
+   "x": 33.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "GitHub: github.com/hxxtsxxh",
+      "b": false,
+      "i": false,
+      "u": "https://github.com/hxxtsxxh"
+     }
+    ]
+   ]
+  },
+  {
+   "y": 106.2,
+   "x": 33.8,
+   "size": 12,
+   "caps": true,
+   "cols": [
+    [
+     {
+      "t": "Education",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 122.1,
+   "x": 43.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "Georgia Institute of Technology",
+      "b": true,
+      "i": false
+     }
+    ],
+    [
+     {
+      "t": "Atlanta, Georgia",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 134,
+   "x": 43.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "Bachelor of Science - Computer Science (Cybersecurity and Intelligence)",
+      "b": false,
+      "i": true
+     }
+    ],
+    [
+     {
+      "t": "August 2023 – May 2026",
+      "b": false,
+      "i": true
+     }
+    ]
+   ]
+  },
+  {
+   "y": 149.5,
+   "x": 33.8,
+   "size": 12,
+   "caps": true,
+   "cols": [
+    [
+     {
+      "t": "Experience",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 165.4,
+   "x": 43.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "IBM",
+      "b": true,
+      "i": false
+     }
+    ],
+    [
+     {
+      "t": "San Jose, California",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 177.3,
+   "x": 43.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "Software Developer",
+      "b": false,
+      "i": true
+     }
+    ],
+    [
+     {
+      "t": "August 2026 – Present",
+      "b": false,
+      "i": true
+     }
+    ]
+   ]
+  },
+  {
+   "y": 189.8,
+   "x": 55.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "◦",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Production Agentic AI for ITSM",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Shipped the ServiceNow skill for IBM’s agentic AI platform for Z operations, lifting",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 200.7,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "acceptance pass rate",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " 13 points (81% to 94%)",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": 13 Python tools and 25 routing workflows across the ITSM incident,",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 211.7,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "change-request, and CMDB lifecycle (creation, assignment, resolution, risk/impact transitions, CI dependency mapping).",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 223.3,
+   "x": 56.1,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "◦",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Zero-Egress Vector Search",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Built semantic search for duplicate-incident detection (sentence-transformers, ChromaDB",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 234.3,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "vector DB) tested on",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " 1,000+ incidents",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ", meeting IBM network compliance via local inference with zero external API calls.",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 245.9,
+   "x": 56.1,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "◦",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Anti-Hallucination Release Gate",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Architected an LLM agent evaluation harness: a 700-line ground-truth grader (13",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 256.8,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "assertion types) validating agent output against live ServiceNow state, not keywords, plus 4 harness extensions for credential",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 267.8,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "injection and state snapshots; gates a 75-case regression benchmark every release.",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 279.4,
+   "x": 56.1,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "◦",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Mainframe-to-CMDB Agent Orchestration",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Unified IBM Concert for Z mainframe telemetry, the ServiceNow CMDB,",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 290.4,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "and Zen Agent root-cause analysis (RCA) so a single natural-language query correlates operational anomalies with change",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 301.3,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "requests, detects unauthorized changes, and computes dependency blast radius across",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " 6,000+ configuration items",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ".",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 316.4,
+   "x": 43.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "United Parcel Service (UPS)",
+      "b": true,
+      "i": false
+     }
+    ],
+    [
+     {
+      "t": "Atlanta, Georgia",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 328.4,
+   "x": 43.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "Software Engineering Intern",
+      "b": false,
+      "i": true
+     }
+    ],
+    [
+     {
+      "t": "June 2025 – August 2025",
+      "b": false,
+      "i": true
+     }
+    ]
+   ]
+  },
+  {
+   "y": 340.8,
+   "x": 55.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "◦",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " RFID Package-Scanning Health Platform",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Engineered an end-to-end system-health analytics platform on GCP",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 351.8,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "(BigQuery, Cloud Storage, .NET Core) with autonomous SQL parsing for UPS’s RFID-based Smart Package Smart Facility",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 362.8,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "initiative, improving operational visibility and failure detection by",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " 60%",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": " across global package-scanning systems.",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 374.4,
+   "x": 56.1,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "◦",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Misload Anomaly Detection",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Built",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " 1 unified system with 3 Looker Studio dashboards",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": " the operations team uses to",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 385.3,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "flag misload anomalies (packages loaded on the wrong truck), plus a Gemini-powered LLM pipeline generating 7-day trend",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 396.3,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "analysis for immediate corrective action.",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 411.4,
+   "x": 43.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "iVue",
+      "b": true,
+      "i": false
+     }
+    ],
+    [
+     {
+      "t": "Atlanta, Georgia",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 423.3,
+   "x": 43.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "Software Engineering Intern",
+      "b": false,
+      "i": true
+     }
+    ],
+    [
+     {
+      "t": "December 2023 – June 2024",
+      "b": false,
+      "i": true
+     }
+    ]
+   ]
+  },
+  {
+   "y": 435.8,
+   "x": 55.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "◦",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " IoT Drone Fleet Infrastructure",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Advanced IoT drone-network infrastructure for worldwide device monitoring and control",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 446.7,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "(real-time telemetry, remote device management), improving global operational efficiency by",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " 75%",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ".",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 458.4,
+   "x": 56.1,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "◦",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Drone Command-and-Control Platform",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Designed a centralized full-stack drone command-and-control web app (Vue.js",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 469.3,
+   "x": 65.7,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "frontend, Python backend) streamlining remote monitoring and operations.",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 484.1,
+   "x": 33.8,
+   "size": 12,
+   "caps": true,
+   "cols": [
+    [
+     {
+      "t": "Projects",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 500.8,
+   "x": 33.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Lumos - Walking-Route Safety Platform",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ":",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Hacklytics 2026 2nd Overall",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": " winner, now scaling a geospatial ML route-safety",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 511.7,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "engine across",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " 13 U.S. cities",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": " so far: per-city LightGBM Poisson incident models (113K+ street segments in Atlanta) with held-out",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 522.7,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "skill, fairness, and latency gates. Cut NYC p95 latency",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " 27",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": "×",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " (4.9 s to 0.18 s)",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": " by replacing whole-city scans with a 200 m grid",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 533.6,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "index (byte-identical on 1,360 recorded plans). |",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Tech:",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": " Python, FastAPI, LightGBM, React, Cloud Run | ",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": "lumos-safety.netlify.app",
+      "b": false,
+      "i": false,
+      "u": "https://lumos-safety.netlify.app/"
+     }
+    ]
+   ]
+  },
+  {
+   "y": 548.3,
+   "x": 34.2,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " repo-ai - Sandboxed Change Verification CLI",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Published a 60K-line Python CLI to PyPI that builds a SQLite FTS5 code",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 559.2,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "index, maps diffs to impacted tests, and runs them in OS-level sandboxes (macOS Seatbelt, Linux bubblewrap) against the base",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 570.2,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "commit. Autonomous-agent guardrails (Claude Code, Codex): isolated git worktrees, frozen acceptance tests, fail-closed spend",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 581.1,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "caps;",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " 3,500+ CI tests",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ". |",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Tech:",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": " Python, SQLite, pytest, GitHub Actions | ",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": "GitHub",
+      "b": false,
+      "i": false,
+      "u": "https://github.com/hxxtsxxh/repo-ai"
+     },
+     {
+      "t": " | ",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": "PyPI",
+      "b": false,
+      "i": false,
+      "u": "https://pypi.org/project/repo-ai-cli/"
+     },
+     {
+      "t": " | ",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": "hxxtsxxh.github.io/repo-ai",
+      "b": false,
+      "i": false,
+      "u": "https://hxxtsxxh.github.io/repo-ai/"
+     }
+    ]
+   ]
+  },
+  {
+   "y": 595.7,
+   "x": 34.2,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Syllabi - AI Syllabus Management Platform",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Launched a paid syllabus SaaS with 20+ users: multimodal Gemini extraction",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 606.7,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "with schema-constrained structured outputs turns PDF and image syllabi into a multi-course dashboard with Google, Outlook, and",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 617.6,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "Apple calendar sync (iCal), plus serverless Pro AI features (study-plan and lesson-plan generators, assignment breakdowns,",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 628.6,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "cross-course insights). |",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Tech:",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": " React, TypeScript, Firebase, Gemini API, Stripe | ",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": "syllabi.dev",
+      "b": false,
+      "i": false,
+      "u": "https://syllabi.dev/"
+     }
+    ]
+   ]
+  },
+  {
+   "y": 643.2,
+   "x": 34.2,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Tide - Quote-Verified Research Tool",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Built at SearchHack: a retrieval-grounded evidence engine that admits an",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 654.2,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "LLM-extracted fact only when its quote matches the source verbatim, modeling sources, facts, and answers as a dependency DAG",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 665.1,
+   "x": 43.8,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "with incremental recompute. |",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Tech:",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": " TypeScript, Next.js, Claude API, Tavily, Vercel | ",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": "GitHub",
+      "b": false,
+      "i": false,
+      "u": "https://github.com/hxxtsxxh/tide"
+     },
+     {
+      "t": " | ",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": "tide-search.vercel.app",
+      "b": false,
+      "i": false,
+      "u": "https://tide-search.vercel.app/"
+     }
+    ]
+   ]
+  },
+  {
+   "y": 680.2,
+   "x": 33.8,
+   "size": 12,
+   "caps": true,
+   "cols": [
+    [
+     {
+      "t": "Skills",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 694.9,
+   "x": 33.8,
+   "size": 10,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Languages",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ":",
+      "b": false,
+      "i": false
+     }
+    ],
+    [
+     {
+      "t": "Python, TypeScript, JavaScript, Java, SQL, C, Bash",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 707.5,
+   "x": 34.2,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " AI & ML",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ":",
+      "b": false,
+      "i": false
+     }
+    ],
+    [
+     {
+      "t": "LLM agent orchestration, MCP, RAG, LLM evaluation, LangChain, embeddings, vector search",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 720.1,
+   "x": 34.2,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " ML Libraries",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": PyTorch, TensorFlow, Hugging Face Transformers, scikit-learn, LightGBM, XGBoost, pandas, NumPy",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 732.7,
+   "x": 34.2,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Frameworks",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": React, Next.js, React Native, Three.js, SwiftUI, Node.js, FastAPI, .NET Core",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 745.4,
+   "x": 34.2,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Data & Cloud",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Google Cloud (BigQuery, Cloud Run), AWS, Firebase, SQLite, ChromaDB, Docker, Kubernetes, Linux",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  },
+  {
+   "y": 758,
+   "x": 34.2,
+   "size": 9,
+   "caps": false,
+   "cols": [
+    [
+     {
+      "t": "•",
+      "b": false,
+      "i": false
+     },
+     {
+      "t": " Tools & Practices",
+      "b": true,
+      "i": false
+     },
+     {
+      "t": ": Git, GitHub Actions, CI/CD, Azure DevOps, pytest, YAML, Agile",
+      "b": false,
+      "i": false
+     }
+    ]
+   ]
+  }
+ ]
+}

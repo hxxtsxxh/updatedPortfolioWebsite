@@ -1,0 +1,45 @@
+{
+  "name": "heet-shah-long-exposure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build-worker.mjs && NEXT_TELEMETRY_DISABLED=1 WATCHPACK_POLLING=true next dev --webpack --hostname 127.0.0.1 --port 4177",
+    "build": "node scripts/build-worker.mjs && NEXT_TELEMETRY_DISABLED=1 next build",
+    "preview": "node scripts/serve-static.mjs out 4178",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "resume:assets": "node scripts/build-resume.mjs",
+    "e2e": "playwright test",
+    "e2e:update": "playwright test --update-snapshots",
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "worker": "node scripts/build-worker.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "5.3.0",
+    "@react-three/fiber": "9.8.2",
+    "next": "16.4.6",
+    "postprocessing": "6.39.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0",
+    "yjs": "^13.6.33"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "26.6.10",
+    "@types/react": "19.3.2",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "hersheytext": "2.0.0",
+    "lighthouse": "^12.8.2",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "sharp": "0.35.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.1"
+  }
+}

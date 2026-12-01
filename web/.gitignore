@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+playwright-report/
+# Strings that must never appear on the site (one per line); checked by scripts/check-export.mjs and the tests when present.
+.private-strings
