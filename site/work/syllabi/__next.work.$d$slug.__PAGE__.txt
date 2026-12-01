@@ -1,0 +1,92 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1h_8ck02qklrt.js"
+3:"/_next/static/chunks/1mqzx1m0xo51p.js"
+4:"/_next/static/chunks/2hlmpidjxilpl.js"
+5:I[12181,["$2","$3","$4"],"default"]
+6:I[82159,["$2","$3","$4"],"default"]
+7:"/_next/static/chunks/14a6b-8y16js3.js"
+8:"/_next/static/chunks/2l-go66xx0eiv.js"
+9:I[22016,["$2","$3","$4","$7","$8"],""]
+a:I[25138,["$2","$3","$4"],"default"]
+b:I[13322,["$2","$3","$4"],"default"]
+c:I[39756,["$2","$3","$4"],"default"]
+d:I[37457,["$2","$3","$4"],"default"]
+e:I[5099,["$2","$3","$4","$7","$8"],"default"]
+f:I[435,["$2","$3","$4"],"default"]
+10:I[6923,["$2","$3","$4"],"default"]
+11:I[28977,["$2","$3","$4"],"default"]
+12:I[78888,["$2","$3","$4"],"default"]
+13:I[34428,["$2","$3","$4"],"default"]
+14:I[99672,["$2","$3","$4"],"default"]
+1d:I[19862,["$2","$3","$4","$7","$8"],"default"]
+38:"ViewportBoundary"
+39:I[97367,["$2","$3","$4"],"$38"]
+3a:"MetadataBoundary"
+3b:I[97367,["$2","$3","$4"],"$3a"]
+3c:"$Sreact.suspense"
+:HL["/_next/static/chunks/0k0ler-_lj7fy.css","style"]
+16:X
+19:X
+19:C
+1c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Le",null,{"planKey":"case:syllabi","caseTitle":"Syllabi.dev"}],["$","article",null,{"className":"page","children":[["$","header",null,{"className":"page__hero","children":["$","div",null,{"children":[["$","$L9",null,{"className":"back","href":"/#work","children":"Back to all projects"}],["$","$L1d",null,{"className":"page-title","text":"Syllabi.dev"}],["$","p",null,{"className":"page-sub","children":"Turns syllabi in PDFs, images or text into one dashboard of courses, assignments and deadlines that syncs with your calendar."}]]}]}],["$","div",null,{"className":"page__body","children":[["$","dl",null,{"className":"dl","children":[["$","dt",null,{"children":"Context"}],["$","dd",null,{"children":["Paid product, 20+ users",""]}],"$undefined",["$","dt",null,{"children":"My role"}],["$","dd",null,{"children":"Product, design and full-stack build, including payments."}]]}],["$","ul",null,{"className":"stack","aria-label":"Built with","children":[["$","li","React",{"children":"React"}],["$","li","TypeScript",{"children":"TypeScript"}],["$","li","Firebase",{"children":"Firebase"}],"$L1e","$L1f","$L20"]}],"$L21",false,false,false,"$L22",false,"$undefined","$L23",["$L24"],["$L25","$L26"],"$undefined","$L27","$L28","$L29","$L2a","$undefined","$undefined","$undefined","$L2b",["$L2c"],"$L2d","$L2e"]}]]}]],["$L2f","$L30","$L31","$L32","$L33","$L34","$L35"],"$L36"]}],"p":"$@37","v":null,"s":"$16"}}]]
+1a:[["children",{"s":{"n":"slug","t":"d","k":"syllabi","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1b","v":"$19","s":"$16"},"c":"$Q1c"}]]
+17:[["children",{"s":"work","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@18","v":"$19","s":"$16"},"c":"$Q1a"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0k0ler-_lj7fy.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1h_8ck02qklrt.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1mqzx1m0xo51p.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2hlmpidjxilpl.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"var d=document.documentElement;d.classList.add('js');var s=false;try{var c=navigator.connection;s=((c&&c.saveData)||matchMedia('(prefers-reduced-data: reduce)').matches)&&localStorage.getItem('exposure-3d')!=='1'}catch(e){}if(s){d.dataset.saver='1';d.dataset.gl='failed'}else if('WebGL2RenderingContext' in window)d.dataset.gl='loading';else d.dataset.gl='failed';"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Heet Shah\",\"url\":\"https://heettshahh.com\",\"email\":\"mailto:heet1356@gmail.com\",\"jobTitle\":\"Software Developer\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"IBM\"},\"alumniOf\":{\"@type\":\"CollegeOrUniversity\",\"name\":\"Georgia Institute of Technology\"},\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"San Jose\",\"addressRegion\":\"CA\",\"addressCountry\":\"US\"},\"sameAs\":[\"https://github.com/hxxtsxxh\",\"https://linkedin.com/in/heettshahh\"]}"}}]]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L5",null,{}],["$","$L6",null,{}],["$","header",null,{"className":"site-header","children":[["$","$L9",null,{"href":"/","className":"site-header__name","children":"Heet Shah"}],["$","nav",null,{"aria-label":"Main","children":["$","ul",null,{"children":[["$","li",null,{"children":["$","$L9",null,{"href":"/#work","children":"Work"}]}],["$","li",null,{"children":["$","$L9",null,{"href":"/about/","children":"About"}]}],["$","li",null,{"children":["$","$L9",null,{"href":"/resume/","children":"Résumé"}]}],["$","li",null,{"children":["$","$L9",null,{"href":"/#contact","children":"Contact"}]}],["$","li",null,{"children":["$","$La",null,{}]}]]}]}]]}],["$","main",null,{"id":"main","children":["$","$Lb",null,{"children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[[["$","$Le",null,{"planKey":"lost"}],["$","article",null,{"className":"page","children":["$","header",null,{"className":"page__hero page__hero--short","children":["$","div",null,{"children":[["$","h1",null,{"className":"page-title","children":"Nothing was exposed here"}],["$","p",null,{"className":"page-sub","children":"This address doesn’t match a page. The frame was overexposed; give it a second to recover."}],["$","p",null,{"children":[["$","$L9",null,{"href":"/","children":"Go to the home page"}]," or press ",["$","kbd",null,{"children":"/"}]," to jump anywhere."]}]]}]}]}]],[]]}]}]}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L14",null,{}]]}]]}]]}],"p":"$@15","v":null,"s":"$16"},"c":"$Q17"},"h":{"r":["$","$1","h",{"children":[null,["$","$L39",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#03050b"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L3b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Syllabi.dev | Heet Shah"}],["$","meta","1",{"name":"description","content":"Turns syllabi in PDFs, images or text into one dashboard of courses, assignments and deadlines that syncs with your calendar."}],["$","link","2",{"rel":"manifest","href":"/site.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://heettshahh.com/work/syllabi/"}],["$","meta","4",{"property":"og:title","content":"Syllabi.dev"}],["$","meta","5",{"property":"og:description","content":"Turns syllabi in PDFs, images or text into one dashboard of courses, assignments and deadlines that syncs with your calendar."}],["$","meta","6",{"property":"og:url","content":"https://heettshahh.com/work/syllabi/"}],["$","meta","7",{"property":"og:image","content":"https://heettshahh.com/media/og-syllabi.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],"$L3d","$L3e","$L3f","$L40","$L41","$L42","$L43","$L44","$L45","$L46","$L47"]}]}],null]}],"$L48"]}],"p":"$@49","v":null,"s":"$16"}},"a":"$@4a","u":"$@4b","b":"9Rnp7UBBzxqjQ4p0-yuER"}
+4c:I[65477,["$2","$3","$4","$7","$8"],"default"]
+4d:I[96005,["$2","$3","$4","$7","$8"],"default"]
+4e:I[95029,["$2","$3","$4","$7","$8"],"default"]
+4f:I[92046,["$2","$3","$4","$7","$8"],"default"]
+50:I[97367,["$2","$3","$4"],"OutletBoundary"]
+52:I[27201,["$2","$3","$4"],"IconMark"]
+:HL["/_next/static/chunks/2w9f9j1fs97qy.css","style"]
+:HL["/_next/static/chunks/284for8urisk8.css","style"]
+:HL["/_next/static/chunks/01htzn-f39tks.css","style"]
+:HL["/_next/static/chunks/43d1oz-kc1wdw.css","style"]
+:HL["/_next/static/chunks/1fgrluaiqk_hz.css","style"]
+1e:["$","li","Gemini API",{"children":"Gemini API"}]
+1f:["$","li","Stripe",{"children":"Stripe"}]
+20:["$","li","Tailwind",{"children":"Tailwind"}]
+21:["$","ul",null,{"className":"links","children":[["$","li","https://syllabi.dev",{"children":["$","a",null,{"href":"https://syllabi.dev","rel":"noopener","target":"_blank","children":["Open syllabi.dev",["$","span",null,{"className":"sr-only","children":" (opens in a new tab)"}]]}]}]]}]
+22:["$","$L4c",null,{}]
+23:["$","h2",null,{"children":"The problem"}]
+24:["$","p","Every course hides its deadlines in a different document format. Students end up copying dates into calendars by hand.",{"children":"Every course hides its deadlines in a different document format. Students end up copying dates into calendars by hand."}]
+25:["$","figure","/media/captures/syllabi-landing",{"className":"capture-fig","children":[["$","$L4d",null,{"src":"/media/captures/syllabi-landing","alt":"Syllabi.dev landing page with the headline “Comprehend Your Syllabus in Seconds” and preview cards for courses and an upcoming homework deadline.","width":1440,"height":900}],["$","figcaption",null,{"children":"The public landing page."}]]}]
+26:["$","figure","/media/captures/syllabi-features",{"className":"capture-fig","children":[["$","$L4d",null,{"src":"/media/captures/syllabi-features","alt":"Syllabi.dev features: easy upload of PDF, DOCX or image syllabi, AI-powered parsing, calendar sync, and all courses in one dashboard.","width":1440,"height":900}],["$","figcaption",null,{"children":"Feature overview from the public landing page."}]]}]
+27:["$","h2",null,{"children":"Constraints"}]
+28:["$","ul",null,{"className":"bullets","children":[["$","li","Inputs arrive as PDFs, photos and pasted text, each structured differently.",{"children":"Inputs arrive as PDFs, photos and pasted text, each structured differently."}],["$","li","The result has to live where students already look: Google Calendar, Outlook or Apple Calendar.",{"children":"The result has to live where students already look: Google Calendar, Outlook or Apple Calendar."}]]}]
+29:["$","h2",null,{"children":"Decisions"}]
+2a:["$","div",null,{"className":"decisions","children":[["$","$L4e","Extraction with Gemini",{"children":["$","section",null,{"children":[["$","h3",null,{"children":"Extraction with Gemini"}],[["$","p","Multimodal Gemini extraction with schema-constrained structured outputs turns PDF and image syllabi into courses, assignments and deadlines in one structured format.",{"children":"Multimodal Gemini extraction with schema-constrained structured outputs turns PDF and image syllabi into courses, assignments and deadlines in one structured format."}]]]}]}],["$","$L4e","Subscriptions, not exports",{"children":["$","section",null,{"children":[["$","h3",null,{"children":"Subscriptions, not exports"}],[["$","p","Calendar subscription sync (iCal) keeps Google, Outlook and Apple calendars current instead of producing a one-off file.",{"children":"Calendar subscription sync (iCal) keeps Google, Outlook and Apple calendars current instead of producing a one-off file."}]]]}]}],["$","$L4e","A paid tier",{"children":["$","section",null,{"children":[["$","h3",null,{"children":"A paid tier"}],[["$","p","Serverless Pro features, paid through Stripe, generate study plans and lesson plans, break assignments down and surface insights across courses.",{"children":"Serverless Pro features, paid through Stripe, generate study plans and lesson plans, break assignments down and surface insights across courses."}]]]}]}]]}]
+2b:["$","h2",null,{"children":"Where it stands"}]
+2c:["$","p","Live at syllabi.dev, with 20+ users.",{"children":"Live at syllabi.dev, with 20+ users."}]
+2d:["$","p",null,{"className":"sources","children":["Sources: ","heettshahh.com project list (snapshot 420314e); Public résumé, September 2026; Résumé, November 2026","."]}]
+2e:["$","nav",null,{"className":"next","aria-label":"More case studies","children":[["$","$L4f",null,{"className":"next-card","spotlightColor":"rgba(255, 176, 74, 0.22)","spotlightSize":340,"intensity":0.24,"children":["$","$L9",null,{"href":"/work/syncspec/","className":"next-card__link","children":[["$","img",null,{"src":"/media/gallery/syncspec-480.webp","alt":"","width":480,"height":300,"loading":"lazy"}],["$","span",null,{"className":"next-card__text","children":[["$","span",null,{"className":"next-card__label","children":"Next case study"}],["$","span",null,{"className":"next-card__title","children":"SyncSpec"}],["$","span",null,{"className":"next-card__line","children":"Several people edit one JSON schema at once, with TypeScript generated as they type."}]]}]]}]}],["$","$L9",null,{"href":"/#work","children":"Back to all projects"}]]}]
+2f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2w9f9j1fs97qy.css","precedence":"next"}]
+30:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/284for8urisk8.css","precedence":"next"}]
+31:["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/01htzn-f39tks.css","precedence":"next"}]
+32:["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/43d1oz-kc1wdw.css","precedence":"next"}]
+33:["$","link","4",{"rel":"stylesheet","href":"/_next/static/chunks/1fgrluaiqk_hz.css","precedence":"next"}]
+34:["$","script","script-0",{"src":"/_next/static/chunks/14a6b-8y16js3.js","async":true}]
+35:["$","script","script-1",{"src":"/_next/static/chunks/2l-go66xx0eiv.js","async":true}]
+36:["$","$L50",null,{"children":["$","$3c",null,{"name":"Next.MetadataOutlet","children":"$@51"}]}]
+3d:["$","meta","9",{"property":"og:image:height","content":"630"}]
+3e:["$","meta","10",{"property":"og:image:alt","content":"Syllabi.dev, drawn in light over wet asphalt at night."}]
+3f:["$","meta","11",{"property":"og:type","content":"website"}]
+40:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+41:["$","meta","13",{"name":"twitter:title","content":"Syllabi.dev"}]
+42:["$","meta","14",{"name":"twitter:description","content":"Turns syllabi in PDFs, images or text into one dashboard of courses, assignments and deadlines that syncs with your calendar."}]
+43:["$","meta","15",{"name":"twitter:image","content":"https://heettshahh.com/media/og-syllabi.jpg"}]
+44:["$","link","16",{"rel":"icon","href":"/favicon.ico","sizes":"16x16 32x32 48x48"}]
+45:["$","link","17",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}]
+46:["$","link","18",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}]
+47:["$","$L52","19",{}]
+48:["$","meta",null,{"name":"next-size-adjust","content":""}]
+16:300
+51:null
+4b:true
+16:C
+4a:0
+1b:"$undefined"
+18:"$undefined"
+15:"$undefined"
+49:"$undefined"
+37:"$undefined"

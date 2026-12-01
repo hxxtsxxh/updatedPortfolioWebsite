@@ -1,0 +1,66 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1h_8ck02qklrt.js"
+3:"/_next/static/chunks/1mqzx1m0xo51p.js"
+4:"/_next/static/chunks/2hlmpidjxilpl.js"
+5:I[12181,["$2","$3","$4"],"default"]
+6:I[82159,["$2","$3","$4"],"default"]
+7:"/_next/static/chunks/2x52lcppg5919.js"
+8:I[22016,["$2","$3","$4","$7"],""]
+9:I[25138,["$2","$3","$4"],"default"]
+a:I[13322,["$2","$3","$4"],"default"]
+b:I[39756,["$2","$3","$4"],"default"]
+c:I[37457,["$2","$3","$4"],"default"]
+d:I[5099,["$2","$3","$4","$7"],"default"]
+e:I[435,["$2","$3","$4"],"default"]
+f:I[6923,["$2","$3","$4"],"default"]
+10:I[28977,["$2","$3","$4"],"default"]
+11:I[78888,["$2","$3","$4"],"default"]
+12:I[34428,["$2","$3","$4"],"default"]
+13:I[99672,["$2","$3","$4"],"default"]
+29:"ViewportBoundary"
+2a:I[97367,["$2","$3","$4"],"$29"]
+2b:"MetadataBoundary"
+2c:I[97367,["$2","$3","$4"],"$2b"]
+2d:"$Sreact.suspense"
+:HL["/_next/static/chunks/0k0ler-_lj7fy.css","style"]
+15:X
+18:X
+18:C
+19:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Ld",null,{"planKey":"plain"}],["$","article",null,{"className":"page","children":[["$","header",null,{"className":"page__hero page__hero--short","children":["$","div",null,{"children":[["$","$L8",null,{"className":"back","href":"/","children":"Back to the exposures"}],["$","h1",null,{"className":"page-title","children":"Accessibility"}],["$","p",null,{"className":"page-sub","children":"The 3D scenes are decoration; everything they show is also on the page as text."}]]}]}],["$","div",null,{"className":"page__body","children":[["$","h2",null,{"children":"What the site does"}],["$","ul",null,{"className":"bullets","children":[["$","li",null,{"children":"Every page is plain HTML first. The 3D scene behind it is hidden from screen readers and never takes keyboard focus."}],["$","li",null,{"children":"Each project has a full text case study, and the résumé has a text version and a plain-text file."}],["$","li",null,{"children":"“Calm motion” stops the camera moves and scene changes, and turns itself on when your system asks for reduced motion. “Pause” stops all motion."}],"$L1a","$L1b","$L1c","$L1d"]}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]]}]],["$L26"],"$L27"]}],"p":"$@28","v":null,"s":"$15"}}]]
+16:[["children",{"s":"accessibility","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@17","v":"$18","s":"$15"},"c":"$Q19"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0k0ler-_lj7fy.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1h_8ck02qklrt.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1mqzx1m0xo51p.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2hlmpidjxilpl.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"var d=document.documentElement;d.classList.add('js');var s=false;try{var c=navigator.connection;s=((c&&c.saveData)||matchMedia('(prefers-reduced-data: reduce)').matches)&&localStorage.getItem('exposure-3d')!=='1'}catch(e){}if(s){d.dataset.saver='1';d.dataset.gl='failed'}else if('WebGL2RenderingContext' in window)d.dataset.gl='loading';else d.dataset.gl='failed';"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Heet Shah\",\"url\":\"https://heettshahh.com\",\"email\":\"mailto:heet1356@gmail.com\",\"jobTitle\":\"Software Developer\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"IBM\"},\"alumniOf\":{\"@type\":\"CollegeOrUniversity\",\"name\":\"Georgia Institute of Technology\"},\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"San Jose\",\"addressRegion\":\"CA\",\"addressCountry\":\"US\"},\"sameAs\":[\"https://github.com/hxxtsxxh\",\"https://linkedin.com/in/heettshahh\"]}"}}]]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L5",null,{}],["$","$L6",null,{}],["$","header",null,{"className":"site-header","children":[["$","$L8",null,{"href":"/","className":"site-header__name","children":"Heet Shah"}],["$","nav",null,{"aria-label":"Main","children":["$","ul",null,{"children":[["$","li",null,{"children":["$","$L8",null,{"href":"/#work","children":"Work"}]}],["$","li",null,{"children":["$","$L8",null,{"href":"/about/","children":"About"}]}],["$","li",null,{"children":["$","$L8",null,{"href":"/resume/","children":"Résumé"}]}],["$","li",null,{"children":["$","$L8",null,{"href":"/#contact","children":"Contact"}]}],["$","li",null,{"children":["$","$L9",null,{}]}]]}]}]]}],["$","main",null,{"id":"main","children":["$","$La",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}],"notFound":[[["$","$Ld",null,{"planKey":"lost"}],["$","article",null,{"className":"page","children":["$","header",null,{"className":"page__hero page__hero--short","children":["$","div",null,{"children":[["$","h1",null,{"className":"page-title","children":"Nothing was exposed here"}],["$","p",null,{"className":"page-sub","children":"This address doesn’t match a page. The frame was overexposed; give it a second to recover."}],["$","p",null,{"children":[["$","$L8",null,{"href":"/","children":"Go to the home page"}]," or press ",["$","kbd",null,{"children":"/"}]," to jump anywhere."]}]]}]}]}]],[]]}]}]}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}]]}]]}]]}],"p":"$@14","v":null,"s":"$15"},"c":"$Q16"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#03050b"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Accessibility | Heet Shah"}],["$","meta","1",{"name":"description","content":"What this site does for accessibility, what has been tested, and what hasn't."}],["$","link","2",{"rel":"manifest","href":"/site.webmanifest"}],["$","link","3",{"rel":"canonical","href":"https://heettshahh.com/accessibility/"}],["$","meta","4",{"property":"og:title","content":"Accessibility"}],["$","meta","5",{"property":"og:description","content":"What this site does for accessibility, what has been tested, and what hasn't."}],["$","meta","6",{"property":"og:url","content":"https://heettshahh.com/accessibility/"}],["$","meta","7",{"property":"og:image","content":"https://heettshahh.com/media/og-exposure.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Light painted over wet asphalt at night."}],"$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36"]}]}],null]}],"$L37"]}],"p":"$@38","v":null,"s":"$15"}},"a":"$@39","u":"$@3a","b":"9Rnp7UBBzxqjQ4p0-yuER"}
+3b:I[97367,["$2","$3","$4"],"OutletBoundary"]
+3d:I[27201,["$2","$3","$4"],"IconMark"]
+1a:["$","li",null,{"children":"Everything works from the keyboard: Tab through links and controls, or press ? for shortcuts and / to jump anywhere."}]
+1b:["$","li",null,{"children":"Without WebGL, or without JavaScript, the site shows a still image and all the text."}]
+1c:["$","li",null,{"children":"Sound is off unless you turn it on."}]
+1d:["$","li",null,{"children":"Lightning in stormy weather only brightens the sky, a few times a minute at most, and never in calm motion."}]
+1e:["$","h2",null,{"children":"Weather and privacy"}]
+1f:["$","p",null,{"children":"The street shows the weather where you are. To do that, your browser asks get.geojs.io for your rough location from your IP address, then asks Open-Meteo for the current weather there, rounded to about 10 km. Neither request carries cookies, and the result stays in your browser for half an hour. If your browser sends Global Privacy Control or Do Not Track, neither request is made. You can also pick a sky yourself in the camera settings (press C, or choose “Camera settings” from Jump to); that choice is remembered in your browser."}]
+20:["$","h2",null,{"children":"What has been tested"}]
+21:["$","ul",null,{"className":"bullets","children":[["$","li",null,{"children":"Keyboard use, focus order and visible focus on every page."}],["$","li",null,{"children":"Reduced motion, no WebGL and no JavaScript."}],["$","li",null,{"children":"Chromium on a desktop, and phone and tablet sizes in emulation."}]]}]
+22:["$","h2",null,{"children":"What hasn’t"}]
+23:["$","ul",null,{"className":"bullets","children":[["$","li",null,{"children":"A full pass with a screen reader (VoiceOver, NVDA or JAWS)."}],["$","li",null,{"children":"Safari and Firefox. An automated suite for both is part of the site’s checks, but it hasn’t been run yet."}],["$","li",null,{"children":"Real phones and tablets, as opposed to emulation."}]]}]
+24:["$","h2",null,{"children":"Something not working?"}]
+25:["$","p",null,{"children":["Email ",["$","a",null,{"href":"mailto:heet1356@gmail.com","children":"heet1356@gmail.com"}]," and say what you were trying to do. You can also read the"," ",["$","$L8",null,{"href":"/resume/","children":"résumé"}]," as text, or download it as a ",["$","a",null,{"href":"/resume.pdf","children":"PDF"}],"."]}]
+26:["$","script","script-0",{"src":"/_next/static/chunks/2x52lcppg5919.js","async":true}]
+27:["$","$L3b",null,{"children":["$","$2d",null,{"name":"Next.MetadataOutlet","children":"$@3c"}]}]
+2e:["$","meta","11",{"property":"og:type","content":"website"}]
+2f:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+30:["$","meta","13",{"name":"twitter:title","content":"Accessibility"}]
+31:["$","meta","14",{"name":"twitter:description","content":"What this site does for accessibility, what has been tested, and what hasn't."}]
+32:["$","meta","15",{"name":"twitter:image","content":"https://heettshahh.com/media/og-exposure.jpg"}]
+33:["$","link","16",{"rel":"icon","href":"/favicon.ico","sizes":"16x16 32x32 48x48"}]
+34:["$","link","17",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}]
+35:["$","link","18",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}]
+36:["$","$L3d","19",{}]
+37:["$","meta",null,{"name":"next-size-adjust","content":""}]
+15:300
+3c:null
+3a:true
+15:C
+39:0
+17:"$undefined"
+14:"$undefined"
+38:"$undefined"
+28:"$undefined"
