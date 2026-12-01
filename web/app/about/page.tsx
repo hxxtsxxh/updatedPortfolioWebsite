@@ -107,10 +107,14 @@ export default function About() {
               </a>
             </li>
             <li>
-              <Link href="/resume/">Résumé</Link>, or the <a href={identity.resume}>PDF</a>
+              <span>
+                <Link href="/resume/">Résumé</Link>, or the <a href={identity.resume}>PDF</a>
+              </span>
             </li>
             <li className="contact__small">
-              <a href="/heet-shah.vcf">Save my contact card</a>, <Link href="/accessibility/">Accessibility</Link>
+              <span>
+                <a href="/heet-shah.vcf">Save my contact card</a>, <Link href="/accessibility/">Accessibility</Link>
+              </span>
             </li>
           </ul>
         </div>

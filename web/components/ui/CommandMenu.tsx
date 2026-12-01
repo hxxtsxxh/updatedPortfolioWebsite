@@ -88,7 +88,7 @@ export default function CommandMenu() {
           aria-controls="cmd-list"
           aria-activedescendant={results[active] ? `cmd-${active}` : undefined}
           aria-autocomplete="list"
-          placeholder="Jump to a project, page or skill, or type 'email'…"
+          placeholder="Jump to a project, page or skill…"
           value={q}
           onChange={(e) => {
             setQ(e.currentTarget.value);

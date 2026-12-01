@@ -24,9 +24,56 @@ export default function Architecture({ a, id }: { a: Arch; id: string }) {
     return `M ${a1.x} ${a1.y + BH / 2} L ${b1.x} ${b1.y - BH / 2}`;
   };
   const order = a.edges.map(([, t]) => a.nodes.findIndex((n) => n.id === t));
+
+  // Phones: the same steps stacked in one column, in the order the light travels.
+  const seq: string[] = [];
+  for (const [f, t] of a.edges) for (const n of [f, t]) if (!seq.includes(n)) seq.push(n);
+  for (const n of a.nodes) if (!seq.includes(n.id)) seq.push(n.id);
+  const SW = 300, SBW = 300 - PAD * 2 + 24, SRH = 82;
+  const sPos = Object.fromEntries(seq.map((nid, i) => [nid, { x: PAD - 12, y: PAD + i * SRH }]));
+  const SH = seq.length * SRH + PAD * 2 - (SRH - BH);
+  const sPath = (from: string, to: string) => {
+    const p = sPos[from]!, q = sPos[to]!;
+    const x = p.x + SBW / 2;
+    return q.y > p.y ? `M ${x} ${p.y + BH} L ${x} ${q.y}` : `M ${x} ${p.y} L ${x} ${q.y + BH}`;
+  };
+
   return (
     <figure className="arch">
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby={`${id}-cap`} className="arch__svg">
+      <svg viewBox={`0 0 ${SW} ${SH}`} role="img" aria-labelledby={`${id}-cap`} className="arch__svg arch__svg--stacked">
+        <defs>
+          <filter id={`${id}-glow-s`} x="-20%" y="-50%" width="140%" height="200%">
+            <feGaussianBlur stdDeviation="3.2" result="b" />
+            <feMerge>
+              <feMergeNode in="b" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+        </defs>
+        {a.edges.map(([f, t], i) => (
+          <g key={`${f}-${t}`}>
+            <path d={sPath(f, t)} className="arch__wire" />
+            <path d={sPath(f, t)} className="arch__pulse" style={{ animationDelay: `${i * 0.45}s` }} filter={`url(#${id}-glow-s)`} />
+          </g>
+        ))}
+        {a.nodes.map((n, i) => {
+          const p = sPos[n.id]!;
+          return (
+            <g key={n.id} className="arch__node" style={{ animationDelay: `${Math.max(0, order.indexOf(i)) * 0.45 + 0.3}s` }}>
+              <rect x={p.x} y={p.y} width={SBW} height={BH} rx="10" filter={`url(#${id}-glow-s)`} />
+              <text x={p.x + SBW / 2} y={p.y + BH / 2 - (n.source ? 4 : -5)} textAnchor="middle" className="arch__label">
+                {n.label}
+              </text>
+              {n.source && (
+                <text x={p.x + SBW / 2} y={p.y + BH / 2 + 14} textAnchor="middle" className="arch__src">
+                  {n.source.length > 40 ? `…${n.source.slice(-39)}` : n.source}
+                </text>
+              )}
+            </g>
+          );
+        })}
+      </svg>
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby={`${id}-cap`} className="arch__svg arch__svg--wide">
         <defs>
           <filter id={`${id}-glow`} x="-20%" y="-50%" width="140%" height="200%">
             <feGaussianBlur stdDeviation="3.2" result="b" />
