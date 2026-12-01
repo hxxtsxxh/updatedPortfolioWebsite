@@ -15,7 +15,7 @@ One place for my experience, projects and resume that loads fast, works on any s
 
 ## How it works
 
-This repository is the **deployed artifact**, not the app source. `site/` holds a prebuilt Next.js static export (HTML, hashed `_next/` chunks, CSS, a Web Worker, images and the résumé). The earlier Vite source was removed in [#2](https://github.com/hxxtsxxh/updatedPortfolioWebsite/pull/2).
+`site/` holds the deployed site: a prebuilt Next.js static export (HTML, hashed `_next/` chunks, CSS, a Web Worker, images and the résumé). Its source is in [`web/`](web/), with how to develop, check and publish it in [`web/README.md`](web/README.md).
 
 - **No build on deploy.** [`netlify.toml`](netlify.toml) sets an empty build command and publishes `site/`, so a push to `main` is the deploy. [`site/_headers`](site/_headers) caches the hashed chunks and worker for a year.
 - **One night photograph, drawn in light.** Every page is a long exposure: a GPU particle simulation (three.js through React Three Fiber) draws the name, the projects and the skills as light trails, and the scene moves from one drawing to the next as you scroll.
@@ -24,12 +24,20 @@ This repository is the **deployed artifact**, not the app source. `site/` holds 
 
 ## Run it locally
 
+Serve the deployed build as it is:
+
 ```bash
 python3 -m http.server 3000 --directory site
 # open http://localhost:3000
 ```
 
-Keep asset paths relative to `site/`, since Netlify serves that folder as the root.
+Or work on the source:
+
+```bash
+cd web && npm ci && npm run dev
+```
+
+To publish, build in `web/`, copy `web/out/` over `site/` and push `main` (see `web/README.md`).
 
 ## Stack
 
