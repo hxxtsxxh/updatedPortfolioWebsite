@@ -83,7 +83,7 @@ const CASE: Record<string, { line: string; tags: Tag[]; accent: string; alt: str
   },
 };
 
-/** Images from the project media on Heet's LinkedIn (Tide's from its Devpost); without one, a card gets a light drawing. */
+/** Images from the project media on Heet's LinkedIn (Tide's and Trace AI's from their Devpost galleries); without one, a card gets a light drawing. */
 const MORE: Record<string, { line: string; tags: Tag[]; accent: string; art: Art; image?: { slug: string; alt: string } }> = {
   EcoShip: {
     line: "Compares the carbon cost of UPS shipping options across 15+ U.S. corridors.",
@@ -100,7 +100,7 @@ const MORE: Record<string, { line: string; tags: Tag[]; accent: string; art: Art
     tags: ["AI", "Web"],
     accent: "#d08cff",
     art: "trace",
-    image: { slug: "trace-ai", alt: "Trace AI's recording screen: start and stop, a video frame, and record, end and Upload to Firebase buttons." },
+    image: { slug: "trace-ai-feed", alt: "Trace AI's feed: the same dance in two videos side by side, the second with the tracked pose skeleton drawn over the dancer." },
   },
   Tide: {
     line: "Research that keeps only quote-verified facts and rechecks what a source change touches.",
