@@ -11,7 +11,7 @@
 | Simplex noise GLSL in `lib/engine/shaders.ts` | Ashima Arts / Stefan Gustavson "webgl-noise" (adapted) | MIT |
 | All scenes, shaders, particle formations, motifs | Original work for this project | Original |
 | `public/media/exposure-still*.webp`, `og-exposure.jpg` | Rendered from this project's own scene | Original |
-| Project captures (`public/media/captures/`) and gallery images (`public/media/gallery/`) | Screenshots of Heet's own projects, from the project sites, LinkedIn and Devpost | Heet's own work |
+| Project captures (`public/media/captures/`) and gallery images (`public/media/gallery/`) | Screenshots of Heet's own projects, from the project sites, LinkedIn and Devpost (Trace AI's is from its team's Devpost gallery) | Heet's own work, with teammates on the hackathon projects |
 | `resume.pdf`, the favicon and app icons, `content/*.ts` | Heet's résumé, content and icons made for this site | Heet's own |
 
 Build/test only: TypeScript, ESLint, vitest, sharp.

@@ -3,7 +3,7 @@
  * and fall back to the kept copy when it isn't. Built assets (hashed names), textures,
  * fonts and media are served from the cache first. Nothing is ever cached from other sites.
  */
-const VERSION = "le-v1";
+const VERSION = "le-v2";
 const PAGES = `${VERSION}-pages`;
 const ASSETS = `${VERSION}-assets`;
 
